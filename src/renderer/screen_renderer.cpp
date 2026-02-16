@@ -3,6 +3,7 @@
 #include <renderer/shader.hpp>
 
 #include <glbinding/gl/gl.h>
+#include <stdexcept>
 
 using namespace gl;
 

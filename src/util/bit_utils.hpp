@@ -1,5 +1,7 @@
 #pragma once
 
+#include <climits>
+
 #include <util/types.hpp>
 
 namespace bit_utils {
